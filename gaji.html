@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hitung Gaji Pekerja Kontraktor</title>
+</head>
+<body>
+    <h2>Hitung Gaji Pekerja Kontraktor</h2>
+    <form action="gaji.php" method="post">
+        <label>Jam kerja normal per hari:</label><br>
+        <input type="number" name="jam_normal" value="7" readonly><br><br>
+
+        <label>Hari kerja normal per minggu:</label><br>
+        <input type="number" name="hari_kerja" value="5" readonly><br><br>
+
+        <label>Jumlah hari lembur dan jam lembur (format: hari1,jam1;hari2,jam2;...):</label><br>
+        <input type="text" name="lembur" value="6,2;7,3" required><br>
+        <small>Contoh: 6,2;7,3 artinya hari ke-6 lembur 2 jam, hari ke-7 lembur 3 jam</small><br><br>
+
+        <input type="submit" value="Hitung Gaji">
+    </form>
+</body>
+</html>
