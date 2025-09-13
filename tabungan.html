@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hitung Tabungan Bulanan</title>
+</head>
+<body>
+    <h2>Hitung Tabungan Bulanan</h2>
+    <form action="tabungan.php" method="post">
+        <label>Tabungan Awal (Rp):</label><br>
+        <input type="number" name="tabungan_awal" required><br><br>
+
+        <label>Persentase Bunga (% per bulan):</label><br>
+        <input type="number" step="0.01" name="bunga" required><br><br>
+
+        <label>Biaya Administrasi (Rp per bulan):</label><br>
+        <input type="number" name="biaya_admin" required><br><br>
+
+        <label>Jumlah Bulan:</label><br>
+        <input type="number" name="bulan" value="1" min="1" required><br><br>
+
+        <input type="submit" value="Hitung">
+    </form>
+</body>
+</html>
